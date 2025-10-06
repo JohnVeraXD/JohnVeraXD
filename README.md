@@ -4,7 +4,7 @@
 </div>
 
 <!-- Presentación -->
-<h3 align="center">💻 Ing. Software - Full-Stack & Mobile Developer</h3>
+<h3 align="center">💻 Ing. Software - Full-Stack & Web and Mobile Developer</h3>
 <p align="center">
   Apasionado por la tecnología, la IA generativa y el desarrollo de apps web y móviles .
 </p>
